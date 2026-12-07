@@ -99,4 +99,4 @@ ssh root@{hc-data} 'runuser -u postgres -- psql water'
 uv run --with paho-mqtt python -m unittest server/ingest/test_wc_ingest.py
 ```
 
-Backups: `wc-pg-backup.timer`, nightly `pg_dump -Fc water` into `/var/backups/water`, kept for 14 days.
+Backups: `wc-pg-backup.timer`, nightly `pg_dump -Fc water` into `/var/backups/water`, kept for 7 days.
